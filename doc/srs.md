@@ -58,7 +58,7 @@
    - The periodic tasks include sending motor speeds (REQ-019), reading encoder values (REQ-026), and reading IMU data (REQ-033).
    - The periodic sending should stop when disconnected.
 
-**[REQ-019]** Communication protocol with ECU controller must be implemented according to the Сhassis Controller Communication Protocol (protocol.md). Only Serial transport should be implemented.
+**[REQ-019]** Communication protocol with ECU controller must be implemented according to the [Chassis Controller Communication Protocol](https://github.com/KPI-Rover/ecu_sw/blob/main/docs/protocol.md). Only Serial transport should be implemented.
 
 ## Dashboard Requirements
 
@@ -80,7 +80,7 @@
 
 **[REQ-025]** The user must be able to select which motors to display on the chart using checkboxes, which can be combined with the legend for motor selection.
 
-**[REQ-026]** The software must periodically, together with sending motor speeds (REQ-018), read encoder values using the `get_all_encoders` command (as defined in `protocol.md`) to calculate current RPM values for the chart.
+**[REQ-026]** The software must periodically, together with sending motor speeds (REQ-018), read encoder values using the `get_all_encoders` command (as defined in the [protocol](https://github.com/KPI-Rover/ecu_sw/blob/main/docs/protocol.md)) to calculate current RPM values for the chart.
 
 **[REQ-027]** User should be able to change number of encoder ticks per one revolution for all motors. The default value is 1328.
 
@@ -98,7 +98,7 @@
 
 ### IMU Tab Requirements
 
-**[REQ-033]** The IMU tab must periodically read IMU data using the `get_imu` command (as defined in `protocol.md`).
+**[REQ-033]** The IMU tab must periodically read IMU data using the `get_imu` command (as defined in the [protocol](https://github.com/KPI-Rover/ecu_sw/blob/main/docs/protocol.md)).
 
 **[REQ-034]** The IMU tab must display three real-time charts showing acceleration for X, Y, and Z axes.
    - The axes mapping must account for hardware orientation (Hardware Y mapped to App X, Hardware X mapped to App Y).
